@@ -1,2 +1,0 @@
-# Pronote Class Notifier | Documentation 🚀 
-
