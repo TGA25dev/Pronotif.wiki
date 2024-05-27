@@ -32,7 +32,7 @@ Après avoir ouvert l'application vous arriverez sur cette page :
 
 [![i-OS-ntfy-topic-entrypage.jpg](https://i.postimg.cc/mDHKqrG9/i-OS-ntfy-topic-entrypage.jpg)](https://postimg.cc/XGn2B4qN)
 
-3. C'est tout ! Vous êtes désormais abonnés à ce topic.
+3. *C'est tout ! Vous êtes désormais abonnés à ce topic.*
 
 [![i-OS-ntfy-defined-topics-page.jpg](https://i.postimg.cc/1X1bZZ9j/i-OS-ntfy-defined-topics-page.jpg)](https://postimg.cc/ft58xpSc)
 
@@ -51,3 +51,15 @@ Après avoir ouvert l'application vous arriverez sur cette page :
 3. *C'est tout ! Vous êtes désormais abonnés à ce topic.*
 
 [![android-ntfy-defined-topics-page.jpg](https://i.postimg.cc/jSSmTcbt/android-ntfy-defined-topics-page.jpg)](https://postimg.cc/fJ1Bjxyr)
+
+# Installation 🛠️ | Assistant de configuration
+***
+
+Une fois ntfy paramétré vous devez télécharger l'assistant de configuration pour enregistrer vos informations.
+
+Téléchargez le [ici]() *(Windows uniquement)*
+
+1. Une fois téléchargé exécutez le fichier `Pronote Class Notifier vX.X.exe` (Le premier lancement peut être long soyez patients...)
+2. Suivez les instructions à l'écran afin de trouver votre établissement et de vous connecter
+
+`⚠️ IMPORTANT : Si vous utilisez un ENT pour vous connecter seuls ceux de la région Île de France sont pris en charge pour le moment ! ⚠️`
