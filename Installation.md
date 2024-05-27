@@ -22,8 +22,32 @@ Pour la télécharger rien de plus simple, suivez ces liens en fonction de votre
 
 #### iOS
 
-Lorem Ipsum si dolorem amet
+Après avoir ouvert l'application vous arriverez sur cette page :
+
+1. *Cliquez sur le + en haut à droite*
+
+[![i-OS-ntfy-default-homepage.jpg](https://i.postimg.cc/VsX3W5gQ/i-OS-ntfy-default-homepage.jpg)](https://postimg.cc/4nNLJfjB)
+
+2. *Choisissez un nom pour votre topic puis cliquez sur "Subscribe".*<br>⚠️ **VOTRE TOPIC N'EST PAS PROTEGÉ PAR MOT DE PASSE, CHOISISSEZ UN NOM DIFFICILE À DEVINER !** ⚠️
+
+[![i-OS-ntfy-topic-entrypage.jpg](https://i.postimg.cc/mDHKqrG9/i-OS-ntfy-topic-entrypage.jpg)](https://postimg.cc/XGn2B4qN)
+
+3. C'est tout ! Vous êtes désormais abonnés à ce topic.
+
+[![i-OS-ntfy-defined-topics-page.jpg](https://i.postimg.cc/1X1bZZ9j/i-OS-ntfy-defined-topics-page.jpg)](https://postimg.cc/ft58xpSc)
 
 #### Android
 
-Lorem Ipsum si dolorem amet
+Après avoir ouvert l'application vous arriverez sur cette page :
+
+1. *Cliquez sur le + en bas à droite*
+
+[![android-ntfy-default-homepage.jpg](https://i.postimg.cc/gkDQ151g/android-ntfy-default-homepage.jpg)](https://postimg.cc/qzN13mJK)
+
+2. *Choisissez un nom pour votre topic puis cliquez sur "Abonner".*<br>⚠️ **VOTRE TOPIC N'EST PAS PROTEGÉ PAR MOT DE PASSE, CHOISISSEZ UN NOM DIFFICILE À DEVINER !** ⚠️
+
+[![android-ntfy-topic-entrypage.jpg](https://i.postimg.cc/28mgcm9q/android-ntfy-topic-entrypage.jpg)](https://postimg.cc/V5G75y81)
+
+3. *C'est tout ! Vous êtes désormais abonnés à ce topic.*
+
+[![android-ntfy-defined-topics-page.jpg](https://i.postimg.cc/jSSmTcbt/android-ntfy-defined-topics-page.jpg)](https://postimg.cc/fJ1Bjxyr)
