@@ -63,3 +63,25 @@ Téléchargez le [ici]() *(Windows uniquement)*
 2. Suivez les instructions à l'écran afin de trouver votre établissement et de vous connecter
 
 `⚠️ IMPORTANT : Si vous utilisez un ENT pour vous connecter seuls ceux de la région Île de France sont pris en charge pour le moment ! ⚠️`
+
+3. Renseignez le nom de votre topic
+4. Définissez vos horaires de déjeuner
+5. Une fois toutes les étapes complétées vous pourrez importer le dossier `Bot Files` sur votre hébergeur.
+
+# Installation 🛠️ | Bot Discord
+***
+
+Pour le moment le projet est en *self hosting* vous devez héberger le code vous mêmes.
+
+1.Pour ce faire générez un token Discord sur le [Portail Dévéloppeur](https://discord.com/developers/applications)
+
+**Utilisez [cette vidéo](https://youtu.be/vDmed9KcGRc?t=35) de [Comment Coder](https://www.youtube.com/@commentcoder) pour vous aider.** <br>*(Regardez à partir de 0:35 et jusqu'à 3:39)*
+
+2. Une fois votre token généré vous devez le renseigner dans le fichier `pronote_bot_token.env`
+ - Ouvre le avec le bloc notes
+ - Remplacez "Token du Bot" par votre vrai token
+
+# Installation 🛠️ | Hosting
+***
+
+Lorem ipsum sit dolorem amet
